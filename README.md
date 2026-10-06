@@ -1,5 +1,10 @@
 # Sage.js
 
+**WARNING: I've stopped working on sagejs, since https://github.com/sagemathinc/sagebrush is far more interesting and valuable.**
+
+---
+
+
 > **Early alpha:** Sage.js 0.8.0 is intended for outside experimentation.
 > Expect missing functionality, incompatible changes, and rough edges.
 
